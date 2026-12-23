@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T07:40:43+00:00",
+  "checked_at": "2026-12-23T07:28:18+00:00",
   "source_count": 15,
   "sources": {
     "https://gokiwi.in/helpcenter/rewards/6a2/": {
@@ -8,7 +8,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "4162e7dd2eb965ab1757a85b332ea2cd337de91f78da1021241092b42c028430",
       "final_url": "https://gokiwi.in/helpcenter/rewards/6a2/",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://gokiwi.in/helpcenter/rewards/6d1/": {
@@ -17,7 +17,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "ec45569ea4107540c455103767009c14b51143c6f787876c879edae02fc36a91",
       "final_url": "https://gokiwi.in/helpcenter/rewards/6d1/",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://gokiwi.in/neon/neon2/": {
@@ -26,7 +26,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "01bbb9bc82cf819d7dc7e6e087dc655cc763ed02816f49d37b24989b4fcb5779",
       "final_url": "https://gokiwi.in/neon/neon2/",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card": {
@@ -35,7 +35,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "da1725c2f88d3e06b187fceefa9fe211d228d62610a8e1e5f9a51ac88358fecf",
       "final_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.axis.bank.in/cards/credit-card/rupay-credit-card": {
@@ -44,7 +44,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "81b8228df45f381f68214a7b88bde2c35a3944d922a4be875e5f15143470c651",
       "final_url": "https://www.axis.bank.in/cards/credit-card/rupay-credit-card",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.axis.bank.in/docs/default-source/default-document-library/axis-privilege-amex-offers-and-tnc.pdf": {
@@ -53,7 +53,7 @@
       "fingerprint_type": "document-bytes",
       "sha256": "2e4fdf0a8cfe58da91cf6ae940bc222c48e1818b9a4f042293539c37891f2db8",
       "final_url": "https://www.axis.bank.in/docs/default-source/default-document-library/axis-privilege-amex-offers-and-tnc.pdf",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-myzone-cc-bogo-free-district-offer.pdf": {
@@ -62,11 +62,11 @@
       "fingerprint_type": "document-bytes",
       "sha256": "7f4c5edc448b7c9a51919f555b4b342407a21a9ada89035be9fb74ea626bacae",
       "final_url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-myzone-cc-bogo-free-district-offer.pdf",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.bobcard.co.in/credit-card-types/fuel-credit-card-hpcl-energie": {
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "unreachable",
       "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)>",
       "previous_sha256": null
@@ -77,7 +77,7 @@
       "fingerprint_type": "document-bytes",
       "sha256": "135e15693d4d9185369377c68a227475baf5af153a570db1d84921b5382256d8",
       "final_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/Terms-and-Conditions-Millennia-Credit-Card.pdf",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/terms-and-conditions-swiggy-hdfc-bank-credit-card-26052026.pdf": {
@@ -86,7 +86,7 @@
       "fingerprint_type": "document-bytes",
       "sha256": "53a44fd16e1d9fe3902a2a22115025371c2147dacef13e516ef586aba0dcf1a5",
       "final_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/terms-and-conditions-swiggy-hdfc-bank-credit-card-26052026.pdf",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.hdfc.bank.in/credit-cards/millennia-credit-card": {
@@ -95,7 +95,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "de0d1347240729caa5bc10762f3ccbe1059f1e3be917e931c5ef5ca37aa258fc",
       "final_url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card/faqs": {
@@ -104,7 +104,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "97a387d8780270f4817c0599590873af87d1ede589e06ff0491dbe8164ed6cd1",
       "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card/faqs",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-play-credit-card?tabName=welcome-benefits": {
@@ -113,7 +113,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "cd4b265b86dadfceea6b329ef0bc1d8699cc0859d03677aac6942c4bfe4eba73",
       "final_url": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-play-credit-card?tabName=welcome-benefits",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html": {
@@ -122,7 +122,7 @@
       "fingerprint_type": "html-visible-text",
       "sha256": "10c8c56e03316c9ae5ff5f2907a5e955a4f16aef6d23af8a82a502ebcd8278cb",
       "final_url": "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     },
     "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf": {
@@ -131,7 +131,7 @@
       "fingerprint_type": "document-bytes",
       "sha256": "de77386615216fd0c712d8fef974745da0418d1c68f329cd2940211598b4c0cf",
       "final_url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf",
-      "checked_at": "2026-12-22T07:40:43+00:00",
+      "checked_at": "2026-12-23T07:28:18+00:00",
       "state": "reachable"
     }
   }
